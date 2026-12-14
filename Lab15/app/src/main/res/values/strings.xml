@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lab15</string>
+    <string name="book">書名 :</string>
+    <string name="book_hint">請輸入書名</string>
+    <string name="price">價格 :</string>
+    <string name="price_hint">請輸入價格</string>
+    <string name="insert">新增</string>
+    <string name="update">修改</string>
+    <string name="delete">刪除</string>
+    <string name="query">查詢</string>
+</resources>

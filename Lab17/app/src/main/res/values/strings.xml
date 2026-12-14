@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Lab17</string>
+    <string name="query_air">查詢空氣品質</string>
+</resources>
